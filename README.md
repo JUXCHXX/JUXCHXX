@@ -147,8 +147,7 @@ const devFlorian = {
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=JUXCHXX&theme=dark&hide_border=true)](https://git.io/streak-stats)
-
+[![GitHub Streak](https://streak-stats.demolab.com?user=JUXCHXX&theme=github-dark-blue&hide_border=true&locale=es&short_numbers=true)](https://git.io/streak-stats)
 </div>
 
 ---
